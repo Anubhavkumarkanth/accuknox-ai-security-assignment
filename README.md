@@ -24,7 +24,7 @@ The first assignment contains three tasks:
 
 3. Importing users from a CSV file and adding those users, if valid, to a SQLite database.
 
-Since there is no API for the student-score problem, I created a simple local API with "student_api. Py".
+Since there is no API for the student-score problem, I created a simple local API with "student_api.py".
 
 ## Running the scripts
 
@@ -32,7 +32,7 @@ Install the required packages:
 
 ```bash
 
-pip install -r assignment1/requirements. Txt
+pip install -r assignment1/requirements.txt
 
 ```
 
@@ -40,7 +40,7 @@ Run the books API and SQLite task:
 
 ```bash
 
-python assignment1/books_api_sqlite. Py
+python assignment1/books_api_sqlite.py
 
 ```
 
@@ -48,7 +48,7 @@ Run the CSV to SQLite task:
 
 ```bash
 
-python assignment1/csv_to_sqlite. Py
+python assignment1/csv_to_sqlite.py
 
 ```
 
@@ -56,7 +56,7 @@ To attempt the student-score task, run the local API in one terminal:
 
 ```bash
 
-python assignment1/student_api. Py
+python assignment1/student_api.py
 
 ```
 
@@ -64,7 +64,7 @@ Now, in a second terminal, execute the chart script:
 
 ```bash
 
-python assignment1/student_scores_chart. Py
+python assignment1/student_scores_chart.py
 
 ```
 
@@ -72,7 +72,7 @@ The chart is saved as:
 
 ```text
 
-assignment1/scores. Png
+assignment1/scores.png
 
 ```
 
@@ -106,8 +106,6 @@ UPI Pulse visualizes the failure of UPI transactions at 50 of India's top banks 
 
 - [UPI Pulse source code](https://github.com/Anubhavkumarkanth/upi-pulse)
 
-- [Most complex Python code](https://github.com/Anubhavkumarkanth/upi-pulse/blob/main/pipeline/ask. Py)
+- [Most complex Python code](https://github.com/Anubhavkumarkanth/upi-pulse/blob/main/pipeline/ask.py)
 
-- [Most complex database code](https://github.com/Anubhavkumarkanth/retail-cancellation-leakage/blob/main/sql/03_metrics. Sql)
-
-Additionally, I've documented assumptions, constraints and tests that I've performed in the context of this exercise.
+- [Most complex database code](https://github.com/Anubhavkumarkanth/retail-cancellation-leakage/blob/main/sql/03_metrics.sql)
